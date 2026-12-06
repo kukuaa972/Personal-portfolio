@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: #FFFFFF;
+    color: #1C1122;
+}
+.header{
+    background-color: #375C6B;
+}
+.navbar{
+max-width: 1200px;
+padding: 20px;
+margin: auto;
+display:flex;
+justify-content: space-between;
+align-items: center;
+
+
+}
+.navbar a{
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    color: #FFFFFF;
+    font-size: 16px;
+
+}
+.nav-links a:hover{
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #FFFFFF;
+    background-color: #1C1122;
+    padding: 8px;
+    border-radius: 16px;
+}
+.Hamburger{
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background:none;
+    cursor: pointer;
+
+}
+.Hamburger span{
+    width: 25px;
+    height: 3px;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+
+}
+
+
+@media(max-width: 768px){
+.Hamburger{
+    display: flex;
+
+}
+.nav-links{
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    transform: translateY(-150%);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+.nav-links :active{
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+
+}
+}
